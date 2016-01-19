@@ -1,4 +1,4 @@
-# C++ part
+# C++ stand alone
 
 ### Algorithm and data structures
 
@@ -18,4 +18,12 @@
  * Castel Build and Figth - easy creastion of castle ( from Convex polygons in `HashMap2d`, of from discrete tiles on `GridMap2D` ). Inspired by Stronghold.
  * Tactical TotalWar like formation battles from top-view where formations of soldiers are abstracted by soft-bodies ( like rect/quad/triangle/line ) or particles instead actual 3D modesl of individual soldiers. May use also grid based fields by FFT. 
 
-# Python part
+# Python ( + ctypes C++ libs )
+
+* KosmoSuite - simulation enviroment for various space problems
+  * Atomic bomb explosion simulator
+  * Particle in electromagnetic field 
+  * NBody dynamics
+  * SoftBody dynamics
+* ChemSuite
+  * solution of chemical equations
