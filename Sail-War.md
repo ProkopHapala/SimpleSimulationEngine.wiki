@@ -15,3 +15,9 @@
 ### Big modifications
 * consider ship tilting in 3D, stability, buoancy and inertia of manuevers
 * 3D view and models ?
+
+# References and Historical resources
+
+A lateen rig rises better towards the wind and is far more maneuverable, allowing tacking and beating to the wind. Although it is more difficult to tack with than the Marconi- or gaff rigs, it has a better aspect ratio than the square rig.
+
+* latin rig - _However, it runs poorly. Thus, the Spaniards often re-rigged their vessels when they ventured out of the Mediterranean into the Atlantic, where the winds are constant and a square rig had the advantage._ https://en.wikipedia.org/wiki/Lateen#Comparison_to_square_rig
