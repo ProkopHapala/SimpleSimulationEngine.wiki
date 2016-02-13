@@ -6,6 +6,7 @@
 * islands - mostly just to make environment less homogeneous
 * different types of shots - ball, chain, grapes
 * damage model - hull damage (differet sides), sail damage, crew damage
+  * Raking fire - https://en.wikipedia.org/wiki/Raking_fire
 
 ### simple but unsure
 * sea currents - again to make environment less homogeneous 
