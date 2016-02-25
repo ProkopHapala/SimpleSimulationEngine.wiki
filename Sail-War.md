@@ -3,6 +3,7 @@
 ### Important and not problematic
 * automatic engine to compute ship polars
 * auto-pilot which would enable handling larger fleet
+* ship stability 2D (xz-plane) - by cutting triangles by line ( area of whole triangle minus area of trimmed tringle, do not compute the quadshape rest )
 * islands - mostly just to make environment less homogeneous
 * different types of shots - ball, chain, grapes
 * damage model - hull damage (differet sides), sail damage, crew damage
@@ -15,6 +16,7 @@
 ### Big modifications
 * consider ship tilting in 3D, stability, buoancy and inertia of manuevers
 * 3D view and models ?
+* make dynamic library in python to simulate the ships
 
 # References and Historical resources
 
