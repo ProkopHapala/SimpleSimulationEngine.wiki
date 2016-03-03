@@ -37,3 +37,6 @@
 * http://www.sdltutorials.com/sdl-net-part-1-user-tutorial
 * http://headerphile.com/sdl2/sdl2-part-12-multiplayer/
 * http://beej.us/guide/bgnet/output/html/multipage/index.html
+* working UDP example in my dropbox 
+   * https://www.dropbox.com/sh/1h88trqs93cfd25/AACrg5VyAQcCrAfHUVG19hbLa?dl=0
+   * /dropbox/mydevsw/ccko/SDL2/SDL2_net/UDP
