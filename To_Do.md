@@ -27,3 +27,13 @@
   * SoftBody dynamics
 * ChemSuite
   * solution of chemical equations
+
+
+# Technical
+
+### networking
+* https://www.youtube.com/watch?v=LNSqqxIKX_k
+* http://content.gpwiki.org/SDL:Tutorial:Using_SDL_net
+* http://www.sdltutorials.com/sdl-net-part-1-user-tutorial
+* http://headerphile.com/sdl2/sdl2-part-12-multiplayer/
+* http://beej.us/guide/bgnet/output/html/multipage/index.html
