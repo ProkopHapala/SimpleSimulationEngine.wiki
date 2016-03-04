@@ -40,3 +40,10 @@
 * working UDP example in my dropbox 
    * https://www.dropbox.com/sh/1h88trqs93cfd25/AACrg5VyAQcCrAfHUVG19hbLa?dl=0
    * /dropbox/mydevsw/ccko/SDL2/SDL2_net/UDP
+
+### serialization
+* http://stackoverflow.com/questions/8513202/c-how-to-send-structures-over-socket
+* http://stackoverflow.com/questions/1577161/passing-a-structure-through-sockets-in-c
+* https://developers.google.com/protocol-buffers/?csw=1
+* http://www.boost.org/doc/libs/1_36_0/libs/serialization/example/demo.cpp
+* https://github.com/google/protobuf/blob/master/examples/add_person.cc
