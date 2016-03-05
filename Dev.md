@@ -18,7 +18,8 @@ cmake -G "CodeBlocks - Unix Makefiles" ..
 
 
 ### networking
-* https://www.youtube.com/watch?v=LNSqqxIKX_k
+* SDL tutorial 25 - networking with SDL_net (send and recv TCP packages)  - https://www.youtube.com/watch?v=LNSqqxIKX_k
+* FPS game (OpenGL,SDL,C++) tutorial 12 - multiplayer, networking, server  - https://www.youtube.com/watch?v=iJfC4-yNnzY
 * http://content.gpwiki.org/SDL:Tutorial:Using_SDL_net
 * http://www.sdltutorials.com/sdl-net-part-1-user-tutorial
 * http://headerphile.com/sdl2/sdl2-part-12-multiplayer/
