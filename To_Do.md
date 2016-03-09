@@ -10,6 +10,7 @@
  * 2D N-body simulations with tiles (active, and converged tiles) using `HashMap2D` with fast finite radius pair interaction force given as `r2=dx*dx + dy*dy; fr = (1-r2)^2; (fx,fy)=fr*(dx,dy)`  
 
 ### Games
+ * Inertial - battle game like LIERO/Worms realitime in rotating space ship
  * SpaceShip similator - Build your spaceship and fight with it, using proper physics, realistic materials and technologies in Solar System.
  * AirCraft Simulator where you can build aircraft and try to fly and fight it. All according to proper physics (RigidBody dynamics, aerodynamics, proper damage model, ... )
  * Ship simulator
