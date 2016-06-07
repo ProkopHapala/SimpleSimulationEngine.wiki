@@ -71,6 +71,8 @@ for( balls : grid.sphereIterator( test_ball.pos, interaction_radius ) ){ // iter
 
 **ball-ray collision** - just first hit
 ```c
+double tmin = +infinity;
+int    imin = -1;
 for( balls : grid.rayCollisionIterator_sorted( gun.pos, gun.dir) ){ // this iterator takes care about ordering
     ball.some_procedure( i );
     break;
