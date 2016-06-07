@@ -10,7 +10,7 @@ In both cases the collision problem can be separated to [broad phase](http://htt
 
 The straightforward code for this operations (without iterators) would look something like this:
 
-ball-ball collision
+**ball-ball collision**
 ```c
 boxes = grid.getOverlapingBoxes( test_ball.pos, interaction_radius );
 for( box : boxes ){ 
@@ -38,13 +38,15 @@ while( box = grid.nextBoxOnRay() ){
 
 ball-ray collision - penetrate multiple targets
 ```c
+bullet_power = 1.0;
 ray.init(gun.pos, gun.dir); 
 grid.initRayCating( ray );
 while( box = grid.nextBoxOnRay() ){
     objects            = box.getObjects();
     sorted_hit_objects = sort_by_collision_distance( objects, ray );
     for( i,ball : sorted_hit_objects ){
-       ball.some_procedure( i );
+       bullet_power -= ball.some_procedure( bullet_power );
+       if( bullet_power == 0 ) break;
     }
 }
 ``` 
@@ -60,14 +62,26 @@ while( box = grid.nextBoxOnRay() ){
 
 this complicated logic can be enclosed into custom iterators which will return to user the objects one-by-one in proper order. The user code would then look like this:
 
+**ball-ball collision**
 ```c
 for( balls : grid.sphereIterator( test_ball.pos, interaction_radius ) ){ // iterator takes care about broad phase 
     if( test_ball.collide( ball ) )  some_procedure(ball,test_ball);  // narrow phase
 }
 ```
 
+**ball-ray collision** - just first hit
 ```c
-for( i,balls : grid.rayCollisionIterator_Ordered( gun.pos, gun.dir) ){ // this iterator takes care about ordering
+for( balls : grid.rayCollisionIterator_sorted( gun.pos, gun.dir) ){ // this iterator takes care about ordering
     ball.some_procedure( i );
+    break;
+}
+```
+
+**ball-ray collision** - penetrate multiple targets
+```c
+bullet_power = 1.0;
+for( balls : grid.rayCollisionIterator_sorted( gun.pos, gun.dir) ){ // this iterator takes care about ordering
+    bullet_power -= ball.some_procedure( bullet_power );
+    if( bullet_power == 0 ) break;
 }
 ```
