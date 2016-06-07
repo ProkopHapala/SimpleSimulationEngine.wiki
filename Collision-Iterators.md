@@ -6,6 +6,23 @@ Now I would like to do these two operations:
 
 The straightforward code for this operations (without iterators) would look something like this:
 
+ball-ball collision
 ```c
+boxes = grid.getOverlapingBoxes( test_ball.pos, interaction_radius );
+for( box : boxes ){
+   for( ball : box.getObjects() ){
+      if( test_ball.collide( ball ) )  some_procedure(ball,test_ball);
+   }
+}
 ``` 
 
+ball-ray collision
+```c
+ray.init(gun.pos, gun.dir); 
+grid.initRayCating( ray );
+while( box = grid.nextBoxOnRay() ){
+    for( ball : box.getObjects() ){
+        if( ball.collide( ray ) ) ball.some_procedure();
+    }
+}
+``` 
