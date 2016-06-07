@@ -1,8 +1,11 @@
 Consider I have a [spacial datastructure](https://en.wikipedia.org/wiki/Spatial_database) which divide space into some bounding boxes ( e.g. 3D grid, octree, bounding volume hierarchy ), in each box I have stored several objects (e.g. spherical balls). 
 
-Now I would like to do these two operations:
- * shoot a ray from point `gun.pos` in direction `gun.dir` and execute `ball.some_procedure()` for all balls which colide with that ray.
- * execute `some_procedure(ball,test_ball)` for all balls which collide with a test ball
+Now I would like e.g. these operations:
+ * **ball-ball collision** - execute `some_procedure(ball,test_ball)` for all balls which collide with a test ball
+ * **ray-ball collision** - shoot a ray from point `gun.pos` in direction `gun.dir` and execute `ball.some_procedure()` 
+   * for the first ball ray hits (i.e. closest to the `gun.pos` ).
+   * for all balls ray hits until it consumes all `ray_energy`
+
 
 In both cases the collision problem can be separated to [broad phase](http://http.developer.nvidia.com/GPUGems3/gpugems3_ch32.html) and [narrow phase](http://gamedev.stackexchange.com/questions/45011/narrow-phase-collision-detection-algorithms). 
 * broad phase depends on details of  _spacial datastructure_
@@ -38,15 +41,15 @@ while( box = grid.nextBoxOnRay() ){
 
 ball-ray collision - penetrate multiple targets
 ```c
-bullet_power = 1.0;
+ray_energy = 1.0;
 ray.init(gun.pos, gun.dir); 
 grid.initRayCating( ray );
 while( box = grid.nextBoxOnRay() ){
     objects            = box.getObjects();
     sorted_hit_objects = sort_by_collision_distance( objects, ray );
     for( i,ball : sorted_hit_objects ){
-       bullet_power -= ball.some_procedure( bullet_power );
-       if( bullet_power == 0 ) break;
+       ray_energy -= ball.some_procedure( ray_energy );
+       if( ray_energy < 0 ) break;
     }
 }
 ``` 
@@ -81,9 +84,9 @@ for( balls : grid.rayCollisionIterator_sorted( gun.pos, gun.dir) ){ // this iter
 
 **ball-ray collision** - penetrate multiple targets
 ```c
-bullet_power = 1.0;
+ray_energy = 1.0;
 for( balls : grid.rayCollisionIterator_sorted( gun.pos, gun.dir) ){ // this iterator takes care about ordering
-    bullet_power -= ball.some_procedure( bullet_power );
-    if( bullet_power == 0 ) break;
+    ray_energy -= ball.some_procedure( ray_energy );
+    if( ray_energy < 0 ) break;
 }
 ```
