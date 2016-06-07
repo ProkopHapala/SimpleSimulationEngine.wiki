@@ -20,20 +20,35 @@ for( box : boxes ){
 }
 ``` 
 
-ball-ray collision
+ball-ray collision - just first hit
 ```c
 ray.init(gun.pos, gun.dir); 
 grid.initRayCating( ray );
 while( box = grid.nextBoxOnRay() ){
-    objects = box.getObjects()
-    for( ball : objects ){
-        // if we care if balls are ordered according to the
-        //    position of intersection point along the ray
-        //    it would be more complicated
-        if( ball.collide( ray ) ) ball.some_procedure();  // narrow phase
+    // find the closest collision
+    double tmin = +infinity;
+    int    imin = -1;
+    for( i,ball : box.getObjects() ){
+        double t_hit = ball.collide( ray );
+        if( t_hit < tmin ) { imin=i; tmin=t_hit };
+    }
+    if( imin >= 0 ) ball.some_procedure();
+}
+``` 
+
+ball-ray collision - penetrate multiple targets
+```c
+ray.init(gun.pos, gun.dir); 
+grid.initRayCating( ray );
+while( box = grid.nextBoxOnRay() ){
+    objects = box.getObjects();
+    sorted_hit_objects = sort_by_collision_distance( objects, ray );
+    for( i,ball : box.getObjects() ){
+       if( imin >= 0 ) ball.some_procedure();
     }
 }
 ``` 
+
 
 #### Not nice things about this solutions:
 * user have to write quite lot of code each time he wants to test for some collisions
