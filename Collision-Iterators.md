@@ -21,8 +21,18 @@ ball-ray collision
 ray.init(gun.pos, gun.dir); 
 grid.initRayCating( ray );
 while( box = grid.nextBoxOnRay() ){
-    for( ball : box.getObjects() ){
+    objects = box.getObjects()
+    objects.sortAlongDirection( ray.dir );
+    for( ball : objects ){
         if( ball.collide( ray ) ) ball.some_procedure();
     }
 }
 ``` 
+
+#### Not nice things about this solutions:
+* user have to write quite lot of code each time he wants to test for some collisions
+* if `objects` or `boxes` are returned as some container (e.g. array). This could make several problems
+  * user should take care about this containers ( either allocate/deallocate them, or keep them as some `static` temporaries )
+
+
+  *  
