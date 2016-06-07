@@ -41,10 +41,10 @@ ball-ray collision - penetrate multiple targets
 ray.init(gun.pos, gun.dir); 
 grid.initRayCating( ray );
 while( box = grid.nextBoxOnRay() ){
-    objects = box.getObjects();
+    objects            = box.getObjects();
     sorted_hit_objects = sort_by_collision_distance( objects, ray );
-    for( i,ball : box.getObjects() ){
-       if( imin >= 0 ) ball.some_procedure();
+    for( i,ball : sorted_hit_objects ){
+       ball.some_procedure( i );
     }
 }
 ``` 
@@ -67,7 +67,7 @@ for( balls : grid.sphereIterator( test_ball.pos, interaction_radius ) ){ // iter
 ```
 
 ```c
-for( balls : grid.rayIterator_Ordered( gun.pos, gun.dir) ){ // this iterator takes care about ordering
-    ball.some_procedure();
+for( i,balls : grid.rayCollisionIterator_Ordered( gun.pos, gun.dir) ){ // this iterator takes care about ordering
+    ball.some_procedure( i );
 }
 ```
