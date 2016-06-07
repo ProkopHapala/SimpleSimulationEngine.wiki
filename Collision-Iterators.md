@@ -45,18 +45,14 @@ while( box = grid.nextBoxOnRay() ){
 
 this complicated logic can be enclosed into custom iterators which will return to user the objects one-by-one in proper order. The user code would then look like this:
 
-for( balls : grid.( test_ball.pos, interaction_radius ) ){ // this iterator takes care about order
-    ball.some_procedure();         // 
+```c
+for( balls : grid.sphereIterator( test_ball.pos, interaction_radius ) ){ // iterator takes care about broad phase 
+    if( test_ball.collide( ball ) )  some_procedure(ball,test_ball);  // narrow phase
 }
+```
 
-for( balls : grid.rayIterator_Ordered( gun.pos, gun.dir ) ){ // this iterator takes care about order
-    ball.some_procedure();         // 
+```c
+for( balls : grid.rayIterator_Ordered( gun.pos, gun.dir) ){ // this iterator takes care about ordering
+    ball.some_procedure();
 }
-
- 
-
-
-
-
-
-  *  
+```
