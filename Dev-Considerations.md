@@ -1,2 +1,2 @@
-**besier triangles** - generated for triangle just from vertex and normal information (no topology / neighbor connectivity information is needed)
+**Besier triangles** - generated for triangle just from vertex and normal information (no topology / neighbor connectivity information is needed)
 http://www.gamasutra.com/view/feature/131389/b%C3%A9zier_triangles_and_npatches.php?print=1
