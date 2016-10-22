@@ -19,3 +19,5 @@ Attempt to make physical engine and game-developement environment as simple as p
 - [[MinimalTactics]] - most minimalistic rather abstract simulation of combat between point-like units on large battlefield in 2D
 - [[BlockHouseTactics]] - attempt to make post-appo positional war of gangs in BlockHouses ( like 3D stronghold )
 - [[CastleBuilder]] - simulation of building and sieging castle (inspired by Stroghold) 
+
+## [[Dev Considerations]]
