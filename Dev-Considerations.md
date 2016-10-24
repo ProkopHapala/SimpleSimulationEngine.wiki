@@ -3,3 +3,14 @@
 - Intersection of BesierTerain with ray can be computer efficiently since it is quadratic  
 http://stackoverflow.com/questions/22644594/intersect-line-vs-quadratic-bezier-triangle
 - Box spline should help  ? https://en.wikipedia.org/wiki/Box_spline
+
+### Subdivisions
+rule is - for each edge create new vertex in the middle as linear combination of endpoints (3/8 weight) and opposite vertexes (1/8) weight
+can be computed also analytically (4th-order polynominal http://www.dgp.toronto.edu/people/stam/reality/Research/pdf/loop.pdf )
+https://www.ibiblio.org/e-notes/Splines/loop.html
+http://persson.berkeley.edu/pub/persson06subdiv.pdf
+
+http://www.dgp.toronto.edu/~stam/reality/Research/pub.html
+
+
+http://462cmu.github.io/asst2_meshedit/
