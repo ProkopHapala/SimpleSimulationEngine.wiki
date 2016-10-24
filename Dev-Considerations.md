@@ -14,3 +14,11 @@ http://www.dgp.toronto.edu/~stam/reality/Research/pub.html
 
 
 http://462cmu.github.io/asst2_meshedit/
+
+# fast Fluid Solvers
+A Simple Fluid Solver Based on the FFT - Jos Stam (<1 page of C-code)
+https://github.com/erich666/jgt-code/tree/master/Volume_06/Number_2/Stam2001
+
+
+SIGGRAPH Source codes
+https://github.com/erich666/jgt-code
