@@ -12,10 +12,11 @@ http://persson.berkeley.edu/pub/persson06subdiv.pdf
 
 http://www.dgp.toronto.edu/~stam/reality/Research/pub.html
 
+Gamasutra - https://www.cs.unc.edu/~dm/UNC/COMP258/subdivision.html
 
 http://462cmu.github.io/asst2_meshedit/
 
-# fast Fluid Solvers
+### fast Fluid Solvers
 A Simple Fluid Solver Based on the FFT - Jos Stam (<1 page of C-code)
 https://github.com/erich666/jgt-code/tree/master/Volume_06/Number_2/Stam2001
 
