@@ -28,3 +28,5 @@ https://github.com/erich666/jgt-code
 http://computergraphics.stackexchange.com/questions/1725/whats-the-current-state-of-the-art-algorithm-for-ray-tracing-height-fields
 http://cvc.cs.sunysb.edu/Publications/2003/QQZKW03/184cgi03.pdf
 http://www.iquilezles.org/www/articles/terrainmarching/terrainmarching.htm
+Relaxed Cone-stepping
+http://http.developer.nvidia.com/GPUGems3/gpugems3_ch18.html
