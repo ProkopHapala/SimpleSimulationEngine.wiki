@@ -23,3 +23,8 @@ https://github.com/erich666/jgt-code/tree/master/Volume_06/Number_2/Stam2001
 
 SIGGRAPH Source codes
 https://github.com/erich666/jgt-code
+
+### Height field ray-tracing
+http://computergraphics.stackexchange.com/questions/1725/whats-the-current-state-of-the-art-algorithm-for-ray-tracing-height-fields
+http://cvc.cs.sunysb.edu/Publications/2003/QQZKW03/184cgi03.pdf
+http://www.iquilezles.org/www/articles/terrainmarching/terrainmarching.htm
