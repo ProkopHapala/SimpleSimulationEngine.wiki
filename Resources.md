@@ -14,6 +14,9 @@
 - mandelbrot distance field - https://www.shadertoy.com/view/lsX3W4
 - texture noise 3D - https://www.shadertoy.com/view/4sfGzS
 - spherical hamonics - https://www.shadertoy.com/view/lsfXWH
+- quintic metabals - https://www.shadertoy.com/view/ld2GRz
+- smooth HSV https://www.shadertoy.com/view/MsS3Wc
+- hierarchical voronoi - https://www.shadertoy.com/view/Xll3zX
 
 #### raycast acceleration
 Convex Cone Tracing - https://www.shadertoy.com/view/4sy3Wd 
