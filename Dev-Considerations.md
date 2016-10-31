@@ -30,3 +30,13 @@ http://cvc.cs.sunysb.edu/Publications/2003/QQZKW03/184cgi03.pdf
 http://www.iquilezles.org/www/articles/terrainmarching/terrainmarching.htm
 Relaxed Cone-stepping
 http://http.developer.nvidia.com/GPUGems3/gpugems3_ch18.html
+
+
+### Terrain Shader
+- terrain can be rendered just in some area constrained by outer hull (low resolution polygonal terrain); start rayMarching from gl_FragCoord.z of polygon mesh
+- most importaint is to use gl_FragDepth properly with glDepthRange specifies the viewport depth transformation applied on gl_FragCoord.z. Normally gl_FragDepth=gl_FragCoord.z but it is non-linear;
+https://www.opengl.org/discussion_boards/showthread.php/165149-gl_FragDepth
+
+
+### Cloud Shader  
+- (Similarily to terrain) rayMarching of cloud can start from gl_FragCoord.z to save performance, the cloud is confined in low-ress polygonal mesh (e.g. octahedal/icosahedral sphere)
