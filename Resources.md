@@ -1,3 +1,10 @@
+## OpenGL 3.0 tutorials
+
+http://www.opengl-tutorial.org/beginners-tutorials/tutorial-4-a-colored-cube/
+http://www.opengl-tutorial.org/beginners-tutorials/
+downloaded here
+/home/prokop/SW_dev/ogl-OpenGL-tutorial_0015_33
+
 ## Shaders
 
 - torus - https://www.shadertoy.com/view/4sBGDy
