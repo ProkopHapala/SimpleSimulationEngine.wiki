@@ -53,3 +53,4 @@ http://outerra.blogspot.nl/2012/11/maximizing-depth-buffer-range-and.html
 http://www.leadwerks.com/werkspace/blog/117/entry-1163-large-scale-terrain-algorithms/
 http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter02.html
 Rutine regular grids algorithms http://vterrain.org/LOD/Papers/
+http://www.gdcvault.com/play/1277/HALO-WARS-The-Terrain-of
