@@ -47,3 +47,8 @@ https://www.opengl.org/discussion_boards/showthread.php/165149-gl_FragDepth
 https://www.sjbaker.org/steve/omniv/love_your_z_buffer.html
 http://gamedev.stackexchange.com/questions/74044/how-to-efficiently-render-a-large-terrain-mesh
 http://outerra.blogspot.nl/2012/11/maximizing-depth-buffer-range-and.html
+
+### Terrain
+
+http://www.leadwerks.com/werkspace/blog/117/entry-1163-large-scale-terrain-algorithms/
+http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter02.html
