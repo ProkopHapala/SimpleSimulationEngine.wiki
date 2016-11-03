@@ -40,3 +40,10 @@ https://www.opengl.org/discussion_boards/showthread.php/165149-gl_FragDepth
 
 ### Cloud Shader  
 - (Similarily to terrain) rayMarching of cloud can start from gl_FragCoord.z to save performance, the cloud is confined in low-ress polygonal mesh (e.g. octahedal/icosahedral sphere)
+
+
+
+### Rendering Large scenes ( e.g. Aircraft and space simulator scenes )
+https://www.sjbaker.org/steve/omniv/love_your_z_buffer.html
+http://gamedev.stackexchange.com/questions/74044/how-to-efficiently-render-a-large-terrain-mesh
+http://outerra.blogspot.nl/2012/11/maximizing-depth-buffer-range-and.html
