@@ -20,6 +20,9 @@ Attempt to make physical engine and game-developement environment as simple as p
 - [[BlockHouseTactics]] - attempt to make post-appo positional war of gangs in BlockHouses ( like 3D stronghold )
 - [[CastleBuilder]] - simulation of building and sieging castle (inspired by Stroghold) 
 
+# science
+- [[molecularEditor]] 
+
 ## [[Dev Considerations]]
 
 ## [[Resources]]
