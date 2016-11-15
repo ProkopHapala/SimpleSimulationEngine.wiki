@@ -11,6 +11,11 @@
 - test application on nanocrystal
 - make it .so library and integrate with python using Ctypes
 
-
-
 # other:
+
+
+========= Implementation & Dev consideration
+
+- acceleration of short range interaction
+ - [[bufferGridPoint2PointAcceleration]]  
+
