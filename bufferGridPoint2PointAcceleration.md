@@ -1,0 +1,1 @@
+Algorithm for acceleration of point-to-point radial short range interaction bounded by maximum interaction range $R_MAX$
