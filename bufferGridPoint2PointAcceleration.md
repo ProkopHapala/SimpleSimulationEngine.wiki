@@ -18,6 +18,7 @@ for imol in molecules :
           icell = gridBuff.getCell(jatom)
           for iatom in gridBuff.getAtom(icell) :
                interact(iatom,jatom)
+
 ``` 
 
 ### Properties & considerations
