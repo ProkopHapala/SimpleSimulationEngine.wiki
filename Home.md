@@ -24,5 +24,6 @@ Attempt to make physical engine and game-developement environment as simple as p
 - [[molecularEditor]] 
 
 ## [[Dev Considerations]]
+ - [[Numerical methods]]
 
 ## [[Resources]]
