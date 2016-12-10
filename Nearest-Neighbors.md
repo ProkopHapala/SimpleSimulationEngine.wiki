@@ -10,8 +10,23 @@ In more dimensional space we have to use several independent HashMaps or grids f
 
 
 ```python
-def Ahoj():
-    return 1
+
+cellNeighs2D = [(0,0), (-1,0),(+1,0), (0,-1),(0,+1), (-1,-1),(-1,-1), (-1,+1),(+1,-1) ]
+
+def getPossibleNeighbors( geometry, hashMaps, hashFuncs ):
+    result = None
+    for hashMap,hashFunc in zip( hashMaps, hashFuncs ):
+        hashvec    = [ hf(geometry) for hf in hashFunc ] # compute real valued hashes (properly scaled by step )
+        icell      = [ int(h) for h in hashvec ] # 1D,2D or 3D index of grid cell
+        aspect_set = { hashMap.getInBins( icell + dicell) for dicell in cellNeighs2D } 
+        if( result is None ):
+             result_set = aspect_set # initialize result
+        else:
+             result_set = { x if ( x in result_set ) for x in aspect_set }  # make intersection with previous result
+    return result
+
+
+
 ```
 
 
