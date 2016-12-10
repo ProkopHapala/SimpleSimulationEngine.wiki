@@ -9,10 +9,10 @@ In more dimensional space we have to use several independent HashMaps or grids f
    * if first set total set
 
 
-'''python
+```python
 def Ahoj():
     return 1
-'''
+```
 
 
 
