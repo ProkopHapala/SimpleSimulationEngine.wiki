@@ -18,11 +18,14 @@ def getPossibleNeighbors( geometry, hashMaps, hashFuncs ):
     for hashMap,hashFunc in zip( hashMaps, hashFuncs ):
         hashvec    = [ hf(geometry) for hf in hashFunc ] # compute real valued hashes (properly scaled by step )
         icell      = [ int(h) for h in hashvec ] # 1D,2D or 3D index of grid cell
-        aspect_set = { hashMap.getInBins( icell + dicell) for dicell in cellNeighs2D } 
+        aspect_set = {}
+        for dicell in cellNeighs2D:
+            found_list = hashMap.getInBins( icell + dicell)
+            aspect_set.insert( found_list )
         if( result is None ):
-             result_set = aspect_set # initialize result
+             result_set = aspect_set   # initialize result
         else:
-             result_set = { x if ( x in result_set ) for x in aspect_set }  # make intersection with previous result
+             result_set = { x if ( x in result_set ) for x in aspect_set }    # make intersection with previous result
     return result
 
 
