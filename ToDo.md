@@ -5,4 +5,6 @@
    - can build damns (watter barriers) and dig tranches, pipes, turbines and pumps
    - Player can flood or drain particular basins
    - indroducing viscous Angle of repose simulationg icebergs, mudd, landslide
-   - later also Castles (sparse wall height-fields), Bridges (by soft body truss), BlockHouse Tactics, and vehicles (ships, cars, tanks) can be integrated  
+   - later also Castles (sparse wall height-fields), Bridges (by soft body truss), BlockHouse Tactics, and vehicles (ships, cars, tanks) can be integrated
+   - Graphics - stard with top-view OpenGL1; later can be converted to 3D camera with OpenGL3.0  
+   - it may be even sold on steam for 1$ ?
