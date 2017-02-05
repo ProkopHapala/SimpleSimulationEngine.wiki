@@ -8,3 +8,9 @@
    - later also Castles (sparse wall height-fields), Bridges (by soft body truss), BlockHouse Tactics, and vehicles (ships, cars, tanks) can be integrated
    - Graphics - stard with top-view OpenGL1; later can be converted to 3D camera with OpenGL3.0  
    - it may be even sold on steam for 1$ ?
+
+## Technicalities
+
+## Code Management
+  - Make AeroCraft and SailWar dependent on engine
+    - put general Ship2D, AeroCraft and GroundVehicle classes to engine
