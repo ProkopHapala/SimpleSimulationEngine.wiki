@@ -14,3 +14,5 @@
 ## Code Management
   - Make AeroCraft and SailWar dependent on engine
     - put general Ship2D, AeroCraft and GroundVehicle classes to engine
+  - Make SceneGraph
+    - Object3D (dynamic, static differ by `gpos,grot` parameter)
