@@ -1,3 +1,13 @@
+### Angular forcefileds
+
+phi - https://en.wikipedia.org/wiki/Chebyshev_polynomials
+https://en.wikipedia.org/wiki/De_Moivre's_formula    (Formulae for cosine and sine individually)
+sin(nx) = sum_k comb(n,k) (cos(x))^(k) sin(x)^(n-k) sin((n-k)pi/2)
+cos(nx) = sum_k comb(n,k) (cos(x))^(k) sin(x)^(n-k) cos((n-k)pi/2)
+
+theta - https://en.wikipedia.org/wiki/Spherical_harmonics
+https://en.wikipedia.org/wiki/Associated_Legendre_polynomials#Reparameterization_in_terms_of_angles
+
 ### Besier triangles** 
 - generated for triangle just from vertex and normal information (no topology / neighbor connectivity information is needed) http://www.gamasutra.com/view/feature/131389/b%C3%A9zier_triangles_and_npatches.php?print=1
 - Intersection of BesierTerain with ray can be computer efficiently since it is quadratic  
