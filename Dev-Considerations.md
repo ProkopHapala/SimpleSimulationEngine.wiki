@@ -2,10 +2,13 @@
 
 phi - https://en.wikipedia.org/wiki/Chebyshev_polynomials
 https://en.wikipedia.org/wiki/De_Moivre's_formula    (Formulae for cosine and sine individually)
+
 sin(nx) = sum_k comb(n,k) (cos(x))^(k) sin(x)^(n-k) sin((n-k)pi/2)
+
 cos(nx) = sum_k comb(n,k) (cos(x))^(k) sin(x)^(n-k) cos((n-k)pi/2)
 
 theta - https://en.wikipedia.org/wiki/Spherical_harmonics
+
 https://en.wikipedia.org/wiki/Associated_Legendre_polynomials#Reparameterization_in_terms_of_angles
 
 ### Besier triangles** 
