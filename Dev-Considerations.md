@@ -70,7 +70,9 @@ http://www.gdcvault.com/play/1277/HALO-WARS-The-Terrain-of
 http://gamedev.stackexchange.com/questions/15573/heightmap-voxel-polygon-geometry-terrains
 
 ### Game engine design
-http://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
+Message que architecture instead to reduce interdependence between modules - http://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
+scene graph - http://archive.gamedev.net/archive/reference/programming/features/scenegraph/index.html
+
 
 ### Voxels
 fast frag-shader voxels with AO - http://www.iquilezles.org/www/articles/voxellines/voxellines.htm
