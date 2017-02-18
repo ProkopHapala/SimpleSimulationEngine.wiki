@@ -27,6 +27,7 @@ Attempt to make physical engine and game-developement environment as simple as p
 
 ## [[Dev Considerations]]
  - [[Numerical methods]]
+ - [[Elegant engine]]
 
 ## [[Algorithms]]
  - [[Nearest Neighbors]]
