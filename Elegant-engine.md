@@ -13,26 +13,27 @@ Goal is to make simple physical and rendering engine which is simple and fast, s
 ### class structure
 
 ```
-class Point{
-   Vec3d pos;
-}
-class PointBody{
-   Vec3d pos,vel,force;
-   double mass;
-}
-class Obj3D{
-   Vec3d pos;  // global translation
-   Mat3d rot;  // global rotation or just quaternion ?
-   Vec3d span; // global size, bounding box, scaling along axis
-   virtual update(double dt);
-   virtual update(double dt);
-}
-class RigidBody : Obj3D{
-   Quat4d qrot;
-   double mass;
-}
+        class Point{ Vec3d pos; } // just to prevent diamond problem (?)
+	class PointBody{
+	   public:
+	   Vec3d pos,vel,force;
+	   double mass;
+	}
+	class Object3D{
+	   public:
+	   Vec3d pos;
+	   Mat3d rot;
+	   Vec3d span;
+	}
+	class RigidBody : Object3D, PointBody {
+	   public:
+	   Quat4d qrot;
+	   Mat3d  momentOfInertia;
+	   Vec3d  torque;
+	   Vec3d  angular_velocity;
+	   // pos, vel, force, mass, rot, span  should be inheriate
+	}
 ```
-
 
 see problem here
 http://www.cprogramming.com/tutorial/multiple_inheritance.html
