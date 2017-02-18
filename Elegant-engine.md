@@ -32,3 +32,7 @@ class RigidBody : Obj3D{
    double mass;
 }
 ```
+
+
+see problem here
+http://www.cprogramming.com/tutorial/multiple_inheritance.html
