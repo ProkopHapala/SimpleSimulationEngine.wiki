@@ -69,5 +69,8 @@ Rutine regular grids algorithms http://vterrain.org/LOD/Papers/
 http://www.gdcvault.com/play/1277/HALO-WARS-The-Terrain-of
 http://gamedev.stackexchange.com/questions/15573/heightmap-voxel-polygon-geometry-terrains
 
+### Game engine design
+http://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
+
 ### Voxels
 fast frag-shader voxels with AO - http://www.iquilezles.org/www/articles/voxellines/voxellines.htm
