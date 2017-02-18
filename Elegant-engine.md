@@ -37,3 +37,33 @@ Goal is to make simple physical and rendering engine which is simple and fast, s
 
 see problem here
 http://www.cprogramming.com/tutorial/multiple_inheritance.html
+
+
+To stack overflow
+
+For some physical simulation engine I would like class structure like
+
+    // class Point{ Vec3d pos; } // I consider use this as common parent if that helps
+	class PointBody{
+	   public:
+	   Vec3d pos,vel,force;
+	   double mass;
+	}
+	class Object3D{
+	   public:
+	   Vec3d pos;
+	   Mat3d rot;
+	   Vec3d span;
+	}
+	class RigidBody : public Object3D, public PointBody {
+	   public:
+	   Quat4d qrot;
+	   Mat3d  momentOfInertia;
+	   Vec3d  torque;
+	   Vec3d  angular_velocity;
+	   // pos, vel, force, mass, rot, span  should be inheriate
+	}
+
+The obvious problem is `pos` but perhaps in this particular situation it can be resolved by making common parent for all containing `pos`. But I can imagine more complex situations where that is not feasible; 
+
+When I was searching this problem I found it mostly [in relation to functions](http://www.cprogramming.com/tutorial/virtual_inheritance.html) (mostly virutal) but not much about data. 
