@@ -21,7 +21,8 @@ Attempt to make physical engine and game-developement environment as simple as p
 - [[CastleBuilder]] - simulation of building and sieging castle (inspired by Stroghold) 
 
 # science
-- [[molecularEditor]] 
+ - [[molecularEditor]]
+ - [[GlobalOptimization]] 
 
 ## [[ToDo]]
 
