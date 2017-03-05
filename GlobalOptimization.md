@@ -7,4 +7,7 @@
 
 ## Mutation strategy
  - Move just single molecule - cost of such move is small since collision can be computed efficiently against pre-computed hash-map of all others
- - move the molecule along it's soft DOFs 
+ - move the molecule along it's soft DOFs. These DOFs can be found by several ways
+    - small elementar moves of the molecule (rotations, translations ... by 0.2A )
+    - statistics of previously sampled configurations  
+ - **Mutation box** - if mutation is bounded to rather small move (1.0-3.0A) of single molecule, it is enough to test collision just with subset of atoms inside that box, which is much faster than operation on all atoms.   
