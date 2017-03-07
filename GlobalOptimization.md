@@ -1,5 +1,5 @@
 ## Short Term Road map
- - distance metric for two rotation states
+ - distance metric for two rotation states (and related force transforms)
  - dimer method for one molecule with 7 DOFs (pos,qrot) 
    - then extend to (configuration space collision dynamics) with N sample configurations (N>2)
    - then add forces from frozen atoms, or some other external forcefield (e.g. some valley) 
