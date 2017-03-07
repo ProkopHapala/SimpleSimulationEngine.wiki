@@ -3,7 +3,7 @@
  - dimer method for one molecule with 7 DOFs (pos,qrot) 
    - then extend to (configuration space collision dynamics) with N sample configurations (N>2)
    - then add forces from frozen atoms, or some other external forcefield (e.g. some valley) 
- - Few water molecules (3-8) relax by basin hopping and distinguush by hash-map accelerated comparison
+ - Few water molecules (3-8) relax by basin hopping and distinguished by hash-map accelerated comparison
 
 ### Tests / prototypes:
  - `/python/test_Molecular.py` should be modified such that molecular geometry can be transfered easily
