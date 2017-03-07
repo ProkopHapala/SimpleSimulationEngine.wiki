@@ -10,4 +10,7 @@
  - move the molecule along it's soft DOFs. These DOFs can be found by several ways
     - small elementar moves of the molecule (rotations, translations ... by 0.2A )
     - statistics of previously sampled configurations  
- - **Mutation box** - if mutation is bounded to rather small move (1.0-3.0A) of single molecule, it is enough to test collision just with subset of atoms inside that box, which is much faster than operation on all atoms.   
+ - **Mutation box** - if mutation is bounded to rather small move (1.0-3.0A) of single molecule, it is enough to test collision just with subset of atoms inside that box, which is much faster than operation on all atoms. 
+ - Dimer method for individual molecules
+   - needs to compute distance metric for two rotation states (and corresponding force transformations) - it can be done by cosine-distance between vectors of rotation matrix
+   - we need special Optimizer for just 1 molecule (7 DOFs; pos,qrot) which optimize with respect to 2 forces: (1) atom-wise short range collision forces from static atoms of the rest of the system (accelerated by grid or hashmap) (2) 7DOFs configuration space collision forces with N own replicas (previously sampled configurations of the same molecule)
