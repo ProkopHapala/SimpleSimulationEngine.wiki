@@ -33,6 +33,8 @@ Attempt to make physical engine and game-developement environment as simple as p
 
 ## Algorithms
  - [[Nearest Neighbors]]
+   - [[SphereTree]]
  - [[parallel and GPU local interactions]]
 
 ## [[Resources]]
+ 
