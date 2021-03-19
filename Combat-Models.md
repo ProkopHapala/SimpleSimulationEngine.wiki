@@ -3,6 +3,8 @@ There are several distinct combat models, and unit/weapon systems which should b
 See these files:
 * `cpp/common/CombatModels/MinimalDivisionLevel.h`
 * `cpp/apps/LandTactics/LTUnitType.h`
+* `/home/prokop/git/SimpleSimulationEngine/cpp/apps/NavalBattle/Battleship.h`
+* `cpp/common/engine/Turret.h`
 * `cpp/apps/OrbitalWar/spaceCombat.h`
 * `cpp/apps/FormationTactics/SoldierType.h`
 
