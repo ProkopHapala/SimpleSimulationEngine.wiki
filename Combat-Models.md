@@ -8,7 +8,7 @@ See these files:
 
 ### MinimalDivisionLevel.h
 
-```
+```c++
 struct UnitType{
     int    armorClass;     // light[<10mm], medium[<50mm], heavy[<500mm], super heavy[>500mm]
     double size;           // [m]   => visibility and hit probability
