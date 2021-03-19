@@ -106,7 +106,7 @@ class Battleship : public Ship2D, public CollisionObject { public:
 ```
 ### Formation Tactics
 
-```
+```c++
 class SoldierType{ public:
     std::string name = "default";
     // --- movement
