@@ -1,16 +1,54 @@
 # SpaceCraft Editor
 
-## Stand alone programs:
- 
-* [SolarSystemMap.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SolarSystemMap.cpp) - Map od solar systems with many asteroides obtained from asteroid database (including realistic orbits and velocities)
-* [test_OptContinuousThrust.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/test_OptContinuousThrust.cpp) - Otimization of orbital trajectory with propulsion engines with continuously variable thrust (e.e. ion engines). They are assumed to be limited by power (energy flow), the thrust can be increased at the cost of lower specific impulse (i.e. higher propelant consumption).
-* [test_SpaceFlightODE.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/test_SpaceFlightODE.cpp) - simulates trajctory of space-craft by integration of equations of motion using [ adaptive runge kuttaODE integrator](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/dynamics/ODEintegrator.h). In particular it uses [Runge–Kutta–Fehlberg](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta%E2%80%93Fehlberg_method).
-* [spaceCraftDynamics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCraftDynamics.cpp) - Simulates dynamics of spacecraft (e.g. when it is rotating or conducting other inner-manuevers)
-* [spaceTactics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceTactics.cpp) - Example of using the engine to simulate a simple tactical sitiation where 
+## Problems to solve
 
-## Modules:
+### Damage Model
 
-* [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceCraft.h)
+* Dynamicd of the spaceshit
+  * space-ship layouts which rely of rotation to keep afloat (centrifuga-tensegrity structures to minimize number of heavy girders)
+  * how the spaceship behave during manuevers (e.g. change of orientation)
+  * how what effect have impulse (kick) from pulsed nuclear engines (e.g. [Orion project damper](https://en.wikipedia.org/wiki/Project_Orion_(nuclear_propulsion), [Medusa magnetic parachute](https://en.wikipedia.org/wiki/Nuclear_pulse_propulsion#Medusa)
+  * strenght
+* Interaction of the ship with radiation
+  * Scattering of gamma and  neutron radiation from nuclear engine (nuclear reactor, nuclear pulse capsule), or from other sources (e.g. enemy fire)
+  * Scattering of heat from radiators, from sun or from enemy nuclear bombs
+    * specular reflection
+    * diffuse reflection (radiosity) 
+* Interaction of the ship with magnetic field
+  * Magnetic forces acting on conductors 
+  * Voltage generated on metallic components by movement in magnetic field 
+* Probability of impact of various modules by projectiles
+  * project projectiles on a plane. Store position of modules in a set of grid-points (to check co-location with the projecties)
+  * sort modules (as 1D intervals) to check which will be hit first
+
+### Stand alone programs:
+
+* [SolarSystemMap.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SolarSystemMap.cpp) - **Map od solar system**s with many asteroides obtained from asteroid database (including realistic orbits and velocities)
+* [spaceCraftEditor.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCraftEditor.cpp) - editor of an spacecraft which can be loaded from lua script.
+* [spaceCraftDynamics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCraftDynamics.cpp) - **Simulates dynamics of spacecraft** (e.g. when it is rotating or conducting other inner-manuevers)
+* [spaceTactics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceTactics.cpp) - Example of using the engine to simulate a simple tactical situation where one spacecraft intercept other spacecraft around jupiter moons
+
+### Technical tests / sketches:
+* [test_OptContinuousThrust.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/test_OptContinuousThrust.cpp) - **Otimization of 
+orbital trajectory** with propulsion engines with continuously variable thrust (e.e. ion engines). They are assumed to be limited by power (energy flow), the thrust can be increased at the cost of lower specific impulse (i.e. higher propelant consumption).
+    * [TrajectoryVariation.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/TrajectoryVariation.h) - Solver for trajectroy optimization. 
+* [test_SpaceFlightODE.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/test_SpaceFlightODE.cpp) - **simulates flight of space-craft** by integration of equations of motion using [ adaptive runge kuttaODE integrator](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/dynamics/ODEintegrator.h). In particular it uses [Runge–Kutta–Fehlberg](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta%E2%80%93Fehlberg_method).
+* [orbitEditor.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/orbitEditor.cpp) - editor of trajectories (postion, velocity, acceleration) by mouse.
+
+### Modules:
+
+* [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceCraft.h) - Defines constrcution of spacecraft from components (girders, ropes, guns, sails, heat-shieds, fuel tanks etc. )
+* [SpaceCraftDraw.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceCraftDraw.h) - Draws spacecraft made of individual components.
+* [SpaceDraw.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceDraw.h) - Draw utilities for things like trajectries or planets usefull for space simulations.
+* [SpaceWorld.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceWorld.h) - Space Simulation world with all relevant objects.
 * [SpaceBodies.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SpaceBodies.h) - Utilities for simulation of planets and other objects orbiting in solar system.
 * [RublePile.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/RublePile.h) - Generate and store structure of an astoriede in space.
+* [Asteroid.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/Asteroid.h) - Class for reading asteroid properties from [astorb database](ftp://ftp.lowell.edu/pub/elgb/astorb.html).
+* [asteroidEngineering.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/asteroidEngineering.h) - Class to manipulate and store state of modified asteroides during colonization.
+* [spaceCombat.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCombat.h) - class to simulate space combat. e.g. calculate performance of various guns, impact effects etc.
+
+
+
+
+ 
 
