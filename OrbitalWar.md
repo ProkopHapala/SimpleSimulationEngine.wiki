@@ -4,6 +4,8 @@
 
 ### Damage Model
 
+* Mass and material consumption
+  * Cut the shit into fintite elements made of particular materials. Calculate the density. 
 * Dynamicd of the spaceshit
   * space-ship layouts which rely of rotation to keep afloat (centrifuga-tensegrity structures to minimize number of heavy girders)
   * how the spaceship behave during manuevers (e.g. change of orientation)
@@ -20,6 +22,8 @@
 * Probability of impact of various modules by projectiles
   * project projectiles on a plane. Store position of modules in a set of grid-points (to check co-location with the projecties)
   * sort modules (as 1D intervals) to check which will be hit first
+
+
 
 ### Stand alone programs:
 
