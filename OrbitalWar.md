@@ -2,31 +2,29 @@
 
 ## Problems to solve
 
-### Damage Model
-
-* Mass and material consumption
+* **Damage Model**
+  * Probability of impact of various modules by projectiles
+     * project projectiles on a plane. Store position of modules in a set of grid-points (to check co-location with the projecties)
+     * sort modules (as 1D intervals) to check which will be hit first
+* **Mass and material consumption**
   * Cut the shit into fintite elements made of particular materials. Calculate the density. 
-* Dynamicd of the spaceshit
-  * space-ship layouts which rely of rotation to keep afloat (centrifuga-tensegrity structures to minimize number of heavy girders)
+* **Dynamics of the Truss**
+  * Some space-ship layouts rely on rotation to keep afloat (centrifugal-tensegrity structures to minimize number of heavy girders)
   * how the spaceship behave during manuevers (e.g. change of orientation)
   * how what effect have impulse (kick) from pulsed nuclear engines (e.g. [Orion project damper](https://en.wikipedia.org/wiki/Project_Orion_(nuclear_propulsion), [Medusa magnetic parachute](https://en.wikipedia.org/wiki/Nuclear_pulse_propulsion#Medusa)
-  * strenght
-* Interaction of the ship with radiation
-  * Scattering of gamma and  neutron radiation from nuclear engine (nuclear reactor, nuclear pulse capsule), or from other sources (e.g. enemy fire)
-  * Scattering of heat from radiators, from sun or from enemy nuclear bombs
-    * specular reflection
-    * diffuse reflection (radiosity) 
-* Interaction of the ship with magnetic field
+  * Strenght
+  * [[Truss Simulation]]
+* **Interaction with radiation**
+  * **Scattering of gamma and  neutron radiation** from nuclear engine (nuclear reactor, nuclear pulse capsule), or from other sources (e.g. enemy fire)
+    * [[Monte Carlo Raytracing]]
+  * **Scattering of thermal radiation** from radiators, from sun or from enemy nuclear bombs
+    * Specular reflection
+    * Diffuse reflection ([[Radiosity]]) 
+* **Interaction of the ship with magnetic field**
   * Magnetic forces acting on conductors 
-  * Voltage generated on metallic components by movement in magnetic field 
-* Probability of impact of various modules by projectiles
-  * project projectiles on a plane. Store position of modules in a set of grid-points (to check co-location with the projecties)
-  * sort modules (as 1D intervals) to check which will be hit first
-
-### Magneto-Hydro-Dynamics (MHD)
-
-* Pulse Plasma Nozzle to shield and direct expanding plasma from nuclear pulse (e.g. for inertial nuclear fusion propulsion)
-  [[Magetic Pulse Plasma Nozzle Solver]]  
+  * Voltage generated on metallic components by movement in magnetic field
+  * Pulse Plasma Nozzle to shield and direct expanding plasma from nuclear pulse (e.g. for inertial nuclear fusion propulsion)
+     * [[Magetic Pulse Plasma Nozzle Solver]]  
 
 ## Stand alone programs:
 
