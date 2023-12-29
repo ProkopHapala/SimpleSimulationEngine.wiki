@@ -26,7 +26,7 @@
 ### Magneto-Hydro-Dynamics (MHD)
 
 * Pulse Plasma Nozzle to shield and direct expanding plasma from nuclear pulse (e.g. for inertial nuclear fusion propulsion)
-  [Magetic Pulse Plasma Nozzle]  
+  [[Magetic Pulse Plasma Nozzle Solver]]  
 
 ## Stand alone programs:
 
