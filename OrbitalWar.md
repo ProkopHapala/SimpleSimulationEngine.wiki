@@ -23,16 +23,19 @@
   * project projectiles on a plane. Store position of modules in a set of grid-points (to check co-location with the projecties)
   * sort modules (as 1D intervals) to check which will be hit first
 
+### Magneto-Hydro-Dynamics (MHD)
 
+* Pulse Plasma Nozzle to shield and direct expanding plasma from nuclear pulse (e.g. for inertial nuclear fusion propulsion)
+  [Magetic Pulse Plasma Nozzle]  
 
-### Stand alone programs:
+## Stand alone programs:
 
 * [SolarSystemMap.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/SolarSystemMap.cpp) - **Map od solar system**s with many asteroides obtained from asteroid database (including realistic orbits and velocities)
 * [spaceCraftEditor.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCraftEditor.cpp) - editor of an spacecraft which can be loaded from lua script.
 * [spaceCraftDynamics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceCraftDynamics.cpp) - **Simulates dynamics of spacecraft** (e.g. when it is rotating or conducting other inner-manuevers)
 * [spaceTactics.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/spaceTactics.cpp) - Example of using the engine to simulate a simple tactical situation where one spacecraft intercept other spacecraft around jupiter moons
 
-### Technical tests / sketches:
+## Technical tests / sketches:
 * [test_OptContinuousThrust.cpp](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/test_OptContinuousThrust.cpp) - **Otimization of 
 orbital trajectory** with propulsion engines with continuously variable thrust (e.e. ion engines). They are assumed to be limited by power (energy flow), the thrust can be increased at the cost of lower specific impulse (i.e. higher propelant consumption).
     * [TrajectoryVariation.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/apps/OrbitalWar/TrajectoryVariation.h) - Solver for trajectroy optimization. 
