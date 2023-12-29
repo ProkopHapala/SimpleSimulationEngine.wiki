@@ -8,3 +8,5 @@ In such case we can neglect the dynamics of magnetic field and consider just sta
 * [On-Axis Field Due to a Current Loop](https://tiggerntatie.github.io/emagnet-py/solenoids/current_loop.html)
 * [Off-Axis Field of a Current Loop](https://tiggerntatie.github.io/emagnet-py/offaxis/off_axis_loop.html)
   * [online calculater](https://tiggerntatie.github.io/emagnet/offaxis/iloopcalculator.htm)
+  * [numerical approx. of eliptical function E(k)](https://github.com/stdlib-js/math-base-special-ellipe)
+  * [numerical approx. of eliptical function K(k)](https://github.com/stdlib-js/math-base-special-ellipk)
