@@ -1,5 +1,9 @@
 ## Linearized Truss Elasticity
 
+* See `class SoftBodyLinearized` in [SoftBody.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/dynamics/SoftBody.h) and 
+   * also function ( `SoftBody::evalForceLinearizedBonds( )` and `SoftBody::linearizedBonds( )`  may be relevant
+
+
 Normally we calculate spring force due to bond between two points as
 ```C++
    d  = p[j] - p[i];
