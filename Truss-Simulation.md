@@ -2,7 +2,7 @@
 
 * See `class SoftBodyLinearized` in [SoftBody.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/dynamics/SoftBody.h) and 
    * also function ( `SoftBody::evalForceLinearizedBonds( )` and `SoftBody::linearizedBonds( )`  may be relevant
-
+* Simple C++ implementation of [LBFGS](https://github.com/ultimaille/stlbfgs/blob/main/stlbfgs.cpp)
 
 Normally we calculate spring force due to bond between two points as
 ```C++
