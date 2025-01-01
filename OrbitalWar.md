@@ -8,18 +8,18 @@
      * sort modules (as 1D intervals) to check which will be hit first
 * **Mass and material consumption**
   * Cut the shit into fintite elements made of particular materials. Calculate the density. 
-* **Dynamics of the Truss**
-  * Some space-ship layouts rely on rotation to keep afloat (centrifugal-tensegrity structures to minimize number of heavy girders)
+* **Truss Dynamics**
+  * Some space-ship layouts rely on rotation to keep afloat (centrifugal **tensegrity** structures to minimize number of heavy girders)
   * how the spaceship behave during manuevers (e.g. change of orientation)
   * how what effect have impulse (kick) from pulsed nuclear engines (e.g. [Orion project damper](https://en.wikipedia.org/wiki/Project_Orion_(nuclear_propulsion), [Medusa magnetic parachute](https://en.wikipedia.org/wiki/Nuclear_pulse_propulsion#Medusa)
-  * Strenght
+  * Strengh
   * [[Truss Simulation]]
 * **Interaction with radiation**
-  * **Scattering of gamma and  neutron radiation** from nuclear engine (nuclear reactor, nuclear pulse capsule), or from other sources (e.g. enemy fire)
+  * **X-ray & Neutron Scattering** from nuclear engine (nuclear reactor, nuclear pulse capsule), or from other sources (e.g. enemy fire)
     * [[Monte Carlo Raytracing]]
-  * **Scattering of thermal radiation** from radiators, from sun or from enemy nuclear bombs
-    * Specular reflection
+  * **Thermal Radiation Scattering** from radiators, from sun or from enemy nuclear bombs
     * Diffuse reflection ([[Radiosity]]) 
+    * Specular reflection
 * **Interaction of the ship with magnetic field**
   * Magnetic forces acting on conductors 
   * Voltage generated on metallic components by movement in magnetic field
