@@ -16,8 +16,10 @@ See [SpaceCraft combat simulator project](https://github.com/users/ProkopHapala/
             - $v_k = x_k - x_{k-1}$ is momentum from the previous iteration  
    - When we calculate  $\vec r_0 = \vec b - A \vec p_0 = \vec b - \vec b_0$ on CPU it is simple, but inefficient. We can further increase performance if we calculate it on GPU, however naieve explicit evalution of both $\vec b$ and  $\vec b_0$ independednly is inefficient.
        -  Instead we can use error cancelation when calculating $b_i - b^0_i = \sum_j( b_{ij} - b^0_{ij} )$ together. We can substitute for the definition of both:
-           -  $b_i   = \sum_j k_{ij} l^0_{ij} h_{ij}$, where $h_{ij}=(p^0_i-p^0_j)/l_{ij}$ is normalized direction between points $i,j$ and $l^0_{ij}$ is the rest length of the edge connecting the points. 
+           -  $b_i   = \sum_j k_{ij} l^0_{ij} h_{ij}$, where $h_{ij}=(p^0_j-p^0_i)/l_{ij}$ is normalized direction between points $i,j$ and $l^0_{ij}$ is the rest length of the edge connecting the points. 
            -  $b^0_i = \sum_j k_{ij} p^0_j$
+           -  $b^0_i -  b_i = \sum_j k_{ij} ( p^0_j + l^0_{ij} h_{ij} ) = \sum_j k_{ij} p^j_i$, where $p^j_i$ is position of particle $i$ which would optimize bond $i,j$.
+           - we can define small displacement $s^j_ij = p^j_i - p^0_i = p^0_j + l^0_{ij} h_{ij} $ 
           
       
 
