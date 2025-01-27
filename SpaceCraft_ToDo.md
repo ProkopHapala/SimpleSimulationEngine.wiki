@@ -53,3 +53,10 @@ See [SpaceCraft combat simulator project](https://github.com/users/ProkopHapala/
 - We have new way how to build truss in [ConstructionBlock.h](/home/prokophapala/git/SimpleSimulationEngine/cpp/common/geometry/ConstructionBlock.h) 
 - [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/Orbital/SpaceCraft.h) and [BlockBuilder in ConstructionBlock.h](/home/prokophapala/git/SimpleSimulationEngine/cpp/common/geometry/ConstructionBlock.h) are functionally equivalent and should be merged together. In particular these are node-points connected by sticks. 
 - Howe ver the problem is that the Nodes in  [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/Orbital/SpaceCraft.h) are dimension less an does not hold structure (like attachement points). Nevertheless thiscan be corrected by searching for nearest attachemen faces byt direction vectros of the edges
+
+## Unify Mesh strcutures
+
+* We have really man Mesh Drawing functions (duplicating the code)
+* The final Mesh class should be [MeshBuilder2.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/geometry/MeshBuilder2.h)
+* We copied functionality for UVdrawing from [DrawOGL3.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common_SDL/SDL2OGL3/DrawOGL3.h) and from [Draw3D_Surf.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common_SDL/SDL2OGL/Draw3D_Surf.h) into [DrawUV.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common_SDL/SDL2OGL3/DrawUV.h)
+* All the other mesh builders and drawing classes should be gradualy eliminated
