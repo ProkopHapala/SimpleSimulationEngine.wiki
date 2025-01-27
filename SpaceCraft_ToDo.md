@@ -47,5 +47,9 @@ See [SpaceCraft combat simulator project](https://github.com/users/ProkopHapala/
    - circle (or any other sooth curve (with cutted edged) 
 - Build Girder-truss from simple skeleton rather than independend pieces welded together
    
+## New Truss builder 
 
- 
+- The problem of old spacecraft truss-builder used with [Lua EditSpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/Orbital/EditSpaceCraft.h) is that the girders are not firlmy attached to central node in all degrees of freedom (bending, torq) and they wiggle. 
+- We have new way how to build truss in [ConstructionBlock.h](/home/prokophapala/git/SimpleSimulationEngine/cpp/common/geometry/ConstructionBlock.h) 
+- [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/Orbital/SpaceCraft.h) and [BlockBuilder in ConstructionBlock.h](/home/prokophapala/git/SimpleSimulationEngine/cpp/common/geometry/ConstructionBlock.h) are functionally equivalent and should be merged together. In particular these are node-points connected by sticks. 
+- Howe ver the problem is that the Nodes in  [SpaceCraft.h](https://github.com/ProkopHapala/SimpleSimulationEngine/blob/master/cpp/common/Orbital/SpaceCraft.h) are dimension less an does not hold structure (like attachement points). Nevertheless thiscan be corrected by searching for nearest attachemen faces byt direction vectros of the edges
