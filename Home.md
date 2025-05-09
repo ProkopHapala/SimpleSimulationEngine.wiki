@@ -39,4 +39,6 @@ Attempt to make physical engine and game-developement environment as simple as p
  - [[parallel and GPU local interactions]]
 
 ## [[Resources]]
+
+- [[Astrodynamics Resources]]
  
