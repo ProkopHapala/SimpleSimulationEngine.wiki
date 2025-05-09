@@ -1,3 +1,15 @@
+## Astrodynamics
+
+* [poliastro](https://github.com/poliastro/poliastro) - poliastro is an open source ([MIT](https://github.com/poliastro/poliastro#License)) pure Python library for interactive Astrodynamics and Orbital Mechanics, with a focus on ease of use, speed, and quick visualization.
+* [Fortran-Astrodynamics-Toolkit](https://github.com/jacobwilliams/Fortran-Astrodynamics-Toolkit)
+
+## Aerodynamics
+
+* [FLOWVLM](https://github.com/byuflowlab/FLOWVLM) - Vortex lattice method developed in Julia (by Eduardo Alvarez)
+* [pytornado](https://github.com/airinnova/pytornado) - PyTornado is an implementation of the vortex lattice method (VLM). The VLM, based on potential flow theory, is the simplest general method for 3D aerodynamic analyses of aircraft. 
+* [pyVLM](https://github.com/ggruszczynski/pyVLM) - ython implementation of a 3D Vortex Lattice Method.
+* [xflrpy](https://github.com/nikhil-sethi/xflrpy) - xflrpy is a python enabled version of [xflr5](http://www.xflr5.tech/xflr5.htm) with support for scripting and design optimization using a [python package](https://pypi.org/project/xflrpy/).
+
 ## OpenGL 3.0 tutorials
 
 http://www.opengl-tutorial.org/beginners-tutorials/tutorial-4-a-colored-cube/
