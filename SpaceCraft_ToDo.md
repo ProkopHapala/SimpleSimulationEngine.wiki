@@ -21,13 +21,6 @@ See [SpaceCraft combat simulator project](https://github.com/users/ProkopHapala/
            -  $b^0_i -  b_i = \sum_j k_{ij} ( p^0_j + l^0_{ij} h_{ij} ) = \sum_j k_{ij} p^j_i$, where $p^j_i$ is position of particle $i$ which would optimize bond $i,j$.
            - we can define small displacement $s^j_ij = p^j_i - p^0_i = p^0_j + l^0_{ij} h_{ij} $ 
           
-      
-
-
-
-
-
-
 ## Better sliders 
 
 - Current sliders seems to deform wheels (introducing considerable strain)
@@ -35,17 +28,28 @@ See [SpaceCraft combat simulator project](https://github.com/users/ProkopHapala/
       - This is perhaps also because the anchor points are in vertexes, rather than in the middle of edge
          - we should make popper anchor-points which are placed accurately and connected to the girder by sticks 
 
+## Tensairity 
+ - Inflatable tensairity structures surfaces filled by air (simulate air-pressure in truss simulations)
+ - simulate perssure on faces projected on vertices
+ - simulate air leakage  
+
 ## Truss Generation
 
 - Make generator of the parabolic antena or plazma nozzle
    - it should originate from tiangular (hexagonal) grid ( i.e. triangle-fan, where each triangle is patch of smaller trinagles )
-- Make triangular plates with support truss, in varuous shapes
+- Make triangular plates with support truss, in various shapes
    - triangle
    - rhombus
    - trapezoid
    - hexagon
    - circle (or any other sooth curve (with cutted edged) 
-- Build Girder-truss from simple skeleton rather than independend pieces welded together
+- Build Girder - truss from simple skeleton rather than independend pieces welded together
+- Slabs - truss made of two layers (triangles or quads) connected by struts
+   - struts are connected to nearest neighbors on deformed (skew) cubic grid (6x 100, 12x 110, 8x 111)   
+- Tubes as folded slabs - use UV function to wrap Slab around cylindrical surface
+   - Tube-caps (Capsula) domes - wraped triangular slabs made of tirangles
+        - Look how we do asteroides to ensure continuity of UV mapping at edges (edges must be oriented)
+   - Inflatable tesnairity structures (simulate air-pressure in truss simulations) 
    
 ## New Truss builder 
 
